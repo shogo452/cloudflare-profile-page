@@ -1,5 +1,5 @@
   main = ".open-next/worker.js"
-  name = "cloudflare-profile-page"
+  name = "cloudflare-profile-page-nextjs"
   compatibility_date = "2025-12-19"
   compatibility_flags = ["nodejs_compat"]
   [assets]
